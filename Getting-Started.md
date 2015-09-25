@@ -1,18 +1,14 @@
 This documentation is still being written. It is intended to provide a getting started guide for NAudio. Please be patient while we complete this section
 
 The following topics will be covered:
-* [[How to play an audio file|playing-an-audio-file]]
-
 
 * Installing NAudio
-* Key NAudio Concepts
-    * WaveFormat
-    * Constructing signal chains with WaveStreams, IWaveProviders and ISampleProviders
+* Key Digital Audio Concepts
+    * Wave Formats
+    * Signal Chains
 * Playing Audio
-    * Choosing an output device
-    * Initialising the output device
-    * Pausing and stopping
-    * Playing audio files
+    * [[Understanding output devices|understanding-output-devices]]
+    * [[How to play an audio file|playing-an-audio-file]]
     * Playing streaming audio
     * Playing generated audio
     * Understanding latency and playback position
