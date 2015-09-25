@@ -1,4 +1,4 @@
-We're in the process of moving the NAudio documentation here, but while we do so, please check the [NAudio documentation page at CodePlex](http://naudio.codeplex.com/documentation).
+We're in the process of moving the NAudio documentation here. For additional material on using NAudio, please check [Mark Heath's blog](http://markheath.net/category/naudio) and [NAudio documentation page at CodePlex](http://naudio.codeplex.com/documentation). There is also an [NAudio course on Pluralsight](http://www.shareasale.com/r.cfm?u=1036405&b=611266&m=53701&afftrack=&urllink=www%2Epluralsight%2Ecom%2Fcourses%2Faudio%2Dprogramming%2Dnaudio) which contains seven hours of detailed tutorials on NAudio.
 
 * Getting Started
     * [[Installing NAudio|getting-started]]
