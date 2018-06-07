@@ -9,7 +9,7 @@ Creating our instance of `WaveOutEvent` is simple. By default it will use "devic
 ### Creating the device
 The first step is to create our output device:
 
-    waveOut = WaveOutEvent();
+    waveOut = new WaveOutEvent();
 
 Now normally you would save `waveOut` to a field in a class rather than a local variable, and that's because you could be playing for a long time, and probably don't want to block in your code until playback has finished. It's Disposable, so you'll need a reference to call `Dispose` once playback is finished.
 
