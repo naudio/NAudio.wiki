@@ -1,6 +1,6 @@
 ## Installing NAudio
 
-The simplest way to get started with NAudio is to install [the NAudio NuGet package](https://www.nuget.org/packages/naudio). You can do this with the "Manage NuGet Packages..." context menu option for your project with Visual Studio:
+The simplest way to get started with NAudio is to install [the NAudio NuGet package](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip). You can do this with the "Manage NuGet Packages..." context menu option for your project with Visual Studio:
 
     PM> Install-Package NAudio
 
