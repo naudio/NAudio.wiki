@@ -1,6 +1,6 @@
 ## Installing NAudio
 
-The simplest way to get started with NAudio is to install [the NAudio NuGet package](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip). You can do this with the "Manage NuGet Packages..." context menu option for your project with Visual Studio:
+The simplest way to get started with NAudio is to install [the NAudio NuGet package](https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip). You can do this with the "Manage NuGet Packages..." context menu option for your project with Visual Studio:
 
     PM> Install-Package NAudio
 
